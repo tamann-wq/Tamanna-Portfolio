@@ -1,40 +1,39 @@
-import { BriefcaseBusiness, MapPin } from 'lucide-react';
+import { BriefcaseBusiness, CalendarDays, MapPin } from 'lucide-react';
+import { experience } from '../data/profile';
+import { Reveal, SectionHeading } from './ui';
 
 const ExperienceSection = () => (
     <section className="section section-muted" id="experience">
         <div className="section-wrap">
-            <div className="section-heading">
-                <span className="section-kicker">Experience</span>
-                <h2>Where I’ve grown as a developer</h2>
-                <p>Hands-on experience building frontend features as part of a professional team.</p>
-            </div>
-            <div className="timeline">
-                <div className="timeline-entry">
-                    <article className="surface-card timeline-card">
-                        <div className="timeline-top">
-                            <div>
-                                <h3>Frontend Developer Intern</h3>
-                                <div className="company">Code Fusion Infotech</div>
+            <SectionHeading index="03" kicker="Experience" title="Where I’ve grown as a developer">
+                Professional frontend work on a team, backed by hands-on projects of my own.
+            </SectionHeading>
+
+            <ol className="timeline">
+                {experience.map(({ role, company, type, location, period, points, stack }, i) => (
+                    <Reveal as="li" className="timeline-entry" key={role} delay={i * 0.08}>
+                        <article className="surface-card timeline-card">
+                            <div className="timeline-top">
+                                <div>
+                                    <h3>{role}</h3>
+                                    <div className="company">{company}</div>
+                                </div>
+                                <span className="timeline-date"><CalendarDays size={13} aria-hidden="true" /> {period}</span>
                             </div>
-                            <span className="timeline-date">April 2026 – October 2026</span>
-                        </div>
-                        <p>
-                            Completed a six-month frontend development internship, contributing to
-                            responsive web interfaces and product features using modern frontend
-                            practices.
-                        </p>
-                        <ul>
-                            <li>Developed and refined user-facing interfaces with a focus on responsive behavior.</li>
-                            <li>Worked with React components and frontend application workflows.</li>
-                            <li>Collaborated with teammates to translate requirements into usable product experiences.</li>
-                        </ul>
-                        <div className="about-facts">
-                            <span className="fact-chip"><BriefcaseBusiness size={13} /> Internship</span>
-                            <span className="fact-chip"><MapPin size={13} />Bilaspur Chhattisgarh, India</span>
-                        </div>
-                    </article>
-                </div>
-            </div>
+                            <div className="timeline-meta">
+                                <span><BriefcaseBusiness size={13} aria-hidden="true" /> {type}</span>
+                                <span><MapPin size={13} aria-hidden="true" /> {location}</span>
+                            </div>
+                            <ul className="timeline-points">
+                                {points.map((point) => <li key={point}>{point}</li>)}
+                            </ul>
+                            <ul className="tag-row" aria-label="Technologies used">
+                                {stack.map((tech) => <li className="tech-badge" key={tech}>{tech}</li>)}
+                            </ul>
+                        </article>
+                    </Reveal>
+                ))}
+            </ol>
         </div>
     </section>
 );

@@ -1,32 +1,37 @@
 import { createElement } from 'react';
-import { Cloud, Code2, Database, GitBranch, Layers3, Smartphone } from 'lucide-react';
+import { skillGroups } from '../data/profile';
+import { icons } from './icons';
+import { Reveal, SectionHeading } from './ui';
 
-const groups = [
-    { title: 'Frontend', icon: Code2, skills: ['JavaScript', 'TypeScript', 'React.js', 'Next.js', 'HTML5', 'CSS3', 'Tailwind CSS'] },
-    { title: 'Backend', icon: Layers3, skills: ['Node.js', 'Express.js', 'Python', 'FastAPI'] },
-    { title: 'Mobile', icon: Smartphone, skills: ['React Native', 'Expo'] },
-    { title: 'Database', icon: Database, skills: ['DynamoDB', 'MongoDB', 'Firebase', 'Firestore'] },
-    { title: 'Cloud & auth', icon: Cloud, skills: ['AWS Cognito', 'AWS'] },
-    { title: 'Tools & workflow', icon: GitBranch, skills: ['Git', 'GitHub', 'Docker', 'GitHub Actions', 'Redux'] },
-];
+const marquee = skillGroups.flatMap((group) => group.skills);
 
 const SkillsSection = () => (
     <section className="section" id="skills">
         <div className="section-wrap">
-            <div className="section-heading">
-                <span className="section-kicker">Technical skills</span>
-                <h2>Tools I use to bring ideas to life</h2>
-                <p>A broad, practical toolkit across web, mobile, backend services, and delivery.</p>
+            <SectionHeading index="02" kicker="Skills" title="A frontend core, with full-stack range">
+                Deepest in React and modern JavaScript — comfortable across mobile, APIs, cloud auth and delivery pipelines.
+            </SectionHeading>
+        </div>
+
+        <div className="marquee" aria-hidden="true">
+            <div className="marquee-track">
+                {[...marquee, ...marquee].map((skill, i) => <span key={`${skill}-${i}`}>{skill}</span>)}
             </div>
+        </div>
+
+        <div className="section-wrap">
             <div className="skills-grid">
-                {groups.map(({ title, icon: Icon, skills }) => (
-                    <article className="surface-card skill-card" key={title}>
-                        <div className="card-icon">{createElement(Icon, { size: 18, 'aria-hidden': true })}</div>
-                        <h3>{title}</h3>
-                        <div className="skill-tags">
-                            {skills.map((skill) => <span className="skill-tag" key={skill}>{skill}</span>)}
+                {skillGroups.map(({ title, icon, skills, featured }, i) => (
+                    <Reveal className={`surface-card skill-card${featured ? ' is-featured' : ''}`} key={title} delay={i * 0.05}>
+                        <div className="skill-card-head">
+                            <div className="card-icon">{createElement(icons[icon], { size: 18, 'aria-hidden': true })}</div>
+                            <h3>{title}</h3>
+                            {featured && <span className="pill pill-accent">Primary focus</span>}
                         </div>
-                    </article>
+                        <ul className="skill-tags">
+                            {skills.map((skill) => <li className="skill-tag" key={skill}>{skill}</li>)}
+                        </ul>
+                    </Reveal>
                 ))}
             </div>
         </div>

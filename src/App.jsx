@@ -1,26 +1,29 @@
+import { MotionConfig } from 'motion/react';
 import Header from './Component/Header';
-import { Routes, Route} from 'react-router-dom';
-import Home from './Component/Home';
-import ExperienceList from './Component/ExperiencePage/ExperienceList';
+import HeroSection from './Component/HeroSection/HeroSection';
 import AboutSection from './Component/AboutSection';
-import Contact from './Component/Contact';
+import SkillsSection from './Component/SkillsSection';
+import ExperienceSection from './Component/ExperienceSection';
 import Portfolio from './Component/Portfolio';
+import Contact from './Component/Contact';
 import Footer from './Component/Footer';
 
 function App() {
   return (
-    <>
-      <Header/>
-      <Routes>
-        <Route path='/' element={<Home/>}/>
-        <Route path='/about' element = {<AboutSection/>}/>
-        <Route path='/experience' element = {<ExperienceList/>}/>
-        <Route path='/portfolio' element = {<Portfolio/>}/>
-        <Route path='/contact' element = {<Contact/>}/>
-      </Routes>
+    <MotionConfig reducedMotion="user">
+      <a className="skip-link" href="#about">Skip to content</a>
+      <Header />
+      <main>
+        <HeroSection />
+        <AboutSection />
+        <SkillsSection />
+        <ExperienceSection />
+        <Portfolio />
+        <Contact />
+      </main>
       <Footer />
-    </>
-  )
+    </MotionConfig>
+  );
 }
 
-export default App
+export default App;
