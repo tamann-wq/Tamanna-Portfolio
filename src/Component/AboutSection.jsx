@@ -21,7 +21,7 @@ const AboutSection = () => (
                 <Reveal className="about-story">
                     <p className="lead">
                         What began as curiosity about how websites work turned into a
-                        habit of shipping — personal projects, live client websites, and a six-month frontend internship at
+                        habit of shipping — personal projects, a live client website, and a six-month frontend internship at
                         Code Fusion Infotech.
                     </p>
                     <p>

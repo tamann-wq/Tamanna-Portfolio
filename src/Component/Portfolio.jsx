@@ -10,7 +10,7 @@ const Portfolio = () => (
     <section className="section" id="projects">
         <div className="section-wrap">
             <SectionHeading index="04" kicker="Projects" title="Things I’ve designed, built and shipped">
-                From full-stack apps with real authentication to client websites that are live today.
+                From full-stack apps with real authentication to a client website that is live today.
             </SectionHeading>
 
             <div className="projects-grid">
@@ -41,7 +41,7 @@ const Portfolio = () => (
                 <div className="live-band-head">
                     <div>
                         <span className="snapshot-tag"><span className="availability-dot" aria-hidden="true" /> Live in production</span>
-                        <h3><Globe2 size={18} className="inline-icon" aria-hidden="true" /> Client websites you can visit right now</h3>
+                        <h3><Globe2 size={18} className="inline-icon" aria-hidden="true" /> A client website you can visit right now</h3>
                     </div>
                     <a className="text-link" href={profile.github} target="_blank" rel="noreferrer">
                         <Github size={14} aria-hidden="true" /> More on GitHub <ArrowUpRight size={13} aria-hidden="true" />

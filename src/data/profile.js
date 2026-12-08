@@ -10,7 +10,7 @@ export const profile = {
     role: 'Frontend Developer',
     headline: 'I build fast, responsive React interfaces that feel effortless to use.',
     summary:
-        'Frontend developer with a 6-month React internship, 4 client websites live in production, and a mathematics background that shapes how I break down problems. I care about clean components, accessible UI, and shipping work people actually use.',
+        'Frontend developer with a 6-month React internship, a client website live in production, and a mathematics background that shapes how I break down problems. I care about clean components, accessible UI, and shipping work people actually use.',
     seeking: 'Entry-level Frontend, React Native or Software Developer roles',
     availability: 'Available to join immediately',
     location: 'Bengaluru, Karnataka, India',
@@ -28,7 +28,7 @@ export const profile = {
 
 export const stats = [
     { value: '6 mo', label: 'React internship' },
-    { value: '4', label: 'Client sites live' },
+    { value: '30+', label: 'Tools & technologies' },
     { value: '4', label: 'Full projects built' },
     { value: 'MCA', label: 'Pursuing · 2028' },
 ];
@@ -121,9 +121,6 @@ export const projects = [
 ];
 
 export const liveSites = [
-    { title: 'Rashmi Neuro Hospital', category: 'Healthcare', description: 'Neurology & neurosurgery hospital website.', url: 'http://www.rashmineurohospital.in/' },
-    { title: 'Gajmohini Parisar', category: 'Real estate', description: 'Residential property & home discovery site.', url: 'https://gajmohiniparisar.in/' },
-    { title: 'Atharv Child & Eye Hospital', category: 'Healthcare', description: 'Pediatric and eye-care services website.', url: 'http://www.atharvhospital.co.in/' },
     { title: 'Shivam Motors', category: 'Automotive', description: 'Automotive dealership website.', url: 'https://www.shivammotors.co.in/' },
 ];
 
