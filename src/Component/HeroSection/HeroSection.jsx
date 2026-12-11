@@ -77,7 +77,7 @@ const HeroSection = () => (
                         <span className="tok-k">const</span> <span className="tok-v">tamanna</span> = {'{'}{'\n'}
                         {'  '}role: <span className="tok-s">'Frontend Dev'</span>,{'\n'}
                         {'  '}stack: [<span className="tok-s">'React'</span>, <span className="tok-s">'TS'</span>],{'\n'}
-                        {'  '}joining: <span className="tok-s">'immediately'</span>,{'\n'}
+                        {'  '}joining: <span className="tok-s">'20 Dec 2026'</span>,{'\n'}
                         {'}'};
                     </pre>
                 </div>
@@ -85,7 +85,7 @@ const HeroSection = () => (
                 <div className="float-card status-card">
                     <span className="availability-dot" aria-hidden="true" />
                     <div>
-                        <strong>Immediate joiner</strong>
+                        <strong>Notice ends 20 Dec</strong>
                         <span>{profile.openTo}</span>
                     </div>
                 </div>

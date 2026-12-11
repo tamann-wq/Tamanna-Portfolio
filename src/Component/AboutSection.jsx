@@ -5,7 +5,7 @@ import { CopyButton, Reveal, SectionHeading } from './ui';
 
 const snapshot = [
     { icon: Target, label: 'Looking for', value: profile.seeking },
-    { icon: CalendarCheck, label: 'Availability', value: `${profile.availability} · No notice period` },
+    { icon: CalendarCheck, label: 'Availability', value: `${profile.availability} · Notice period ends 20 Dec` },
     { icon: MapPin, label: 'Location', value: `${profile.location} · ${profile.openTo}` },
     { icon: BriefcaseBusiness, label: 'Experience', value: '6-month Frontend Developer internship, Code Fusion Infotech' },
 ];

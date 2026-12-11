@@ -30,7 +30,7 @@ const Contact = () => {
         <section className="section section-muted" id="contact">
             <div className="section-wrap">
                 <SectionHeading index="05" kicker="Contact" title="Hiring for a frontend role? Let’s talk.">
-                    I’m available to join immediately and usually reply within a day.
+                    My notice period ends on 20 Dec 2026, so I can join right after — and I usually reply within a day.
                 </SectionHeading>
 
                 <div className="contact-grid">

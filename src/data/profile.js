@@ -12,9 +12,9 @@ export const profile = {
     summary:
         'Frontend developer with a 6-month React internship, a client website live in production, and a mathematics background that shapes how I break down problems. I care about clean components, accessible UI, and shipping work people actually use.',
     seeking: 'Entry-level Frontend, React Native or Software Developer roles',
-    availability: 'Available to join immediately',
+    availability: 'Available to join from 20 Dec 2026',
     location: 'Bengaluru, Karnataka, India',
-    openTo: 'Based in Bengaluru · Ready to start now',
+    openTo: 'Based in Bengaluru · Joining from 20 Dec',
     email: 'mishratamanna210@gmail.com',
     phone: '+91 92448 56954',
     whatsapp: '919244856954',
