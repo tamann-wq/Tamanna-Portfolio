@@ -50,7 +50,7 @@ export const experience = [
         company: 'Code Fusion Infotech',
         type: 'Internship',
         location: 'Bilaspur, Chhattisgarh',
-        period: 'Apr 2026 – Oct 2026',
+        period: 'Jun 2026 – Present',
         points: [
             'Built and updated React user-interface components using JavaScript, HTML and CSS.',
             'Implemented responsive page layouts that work across mobile, tablet and desktop.',
