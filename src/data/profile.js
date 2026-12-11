@@ -23,7 +23,7 @@ export const profile = {
     // Add your LinkedIn URL here — recruiters look for it first. It appears automatically once set.
     linkedin: '',
     portrait: `${base}img/Tamanna.jpeg`,
-    resume: `${base}img/Tamanna_Mishra_Resume.pdf`,
+    resume: `${base}img/Tamanna_Mishra.pdf`,
 };
 
 export const stats = [
