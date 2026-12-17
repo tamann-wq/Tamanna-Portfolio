@@ -16,7 +16,7 @@ const HeroSection = () => (
             <div>
                 <Motion.div className="eyebrow" {...rise(0)}>
                     <span className="availability-dot" aria-hidden="true" />
-                    Open to work · {profile.availability}
+                    Open to collaborate · {profile.availability}
                 </Motion.div>
 
                 <Motion.p className="hero-hello" {...rise(0.05)}>
