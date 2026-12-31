@@ -136,3 +136,57 @@ export const navLinks = [
     { id: 'projects', label: 'Projects' },
     { id: 'contact', label: 'Contact' },
 ];
+
+// Homepage sections, top to bottom. `shape` names a drawing in src/lib/shapes.js.
+export const headlineSkills = [
+    'React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Redux',
+    'React Native', 'Node.js', 'FastAPI', 'MongoDB', 'AWS Cognito', 'Docker',
+];
+
+export const work = [
+    {
+        title: 'Nyota',
+        description: 'Plan every family event in one place: guests, tasks, vendors and shared memories.',
+        stack: 'React Native, Expo, FastAPI, AWS',
+        url: 'https://nyota-dev.keyrchain.org/',
+        linkLabel: 'Open Nyota',
+        image: `${base}img/nyota.jpg`,
+        shape: 'diya',
+        background: '#FFE9EE',
+    },
+    {
+        title: 'CrowdWatch',
+        description: 'A crowd-management dashboard with live Socket.IO updates.',
+        stack: 'React, Vite, Socket.IO',
+        url: 'https://tamann-wq.github.io/crowdwatch-kloudspot/',
+        linkLabel: 'Open CrowdWatch',
+        image: `${base}img/crowdwatch.jpg`,
+        shape: 'radar',
+        background: '#F1EDFF',
+    },
+    {
+        title: 'Shivam Motors',
+        description: 'Frontend work on a dealership website, live in production for a real client.',
+        stack: 'React, JavaScript, Bootstrap',
+        url: 'https://www.shivammotors.co.in/',
+        linkLabel: 'Open Shivam Motors',
+        image: `${base}img/shivam-motors.jpg`,
+        shape: 'truck',
+        background: '#E5F7F1',
+    },
+    {
+        title: 'MiniLedger',
+        description: 'A personal lending tracker for loans, repayments and what is still owed.',
+        stack: 'React Native, TypeScript, Express, PostgreSQL',
+        url: 'https://github.com/tamann-wq/MiniLedger',
+        linkLabel: 'See the code on GitHub',
+        shape: 'phone',
+        background: '#E8EFFF',
+    },
+];
+
+export const path = [
+    { title: 'B.Sc. Mathematics', detail: 'Prof. Rajendra Singh (Rajju Bhaiya) University, 2026' },
+    { title: 'Frontend Developer Intern', detail: 'Code Fusion Infotech, April to October 2026' },
+    { title: 'Master of Computer Applications', detail: 'Integral University, expected 2028' },
+];
