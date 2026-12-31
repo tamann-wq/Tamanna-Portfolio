@@ -183,6 +183,28 @@ export const work = [
         shape: 'phone',
         background: '#E8EFFF',
     },
+    // Add a `url` and `linkLabel` to any of these to show a link.
+    {
+        title: 'Full-Stack E-Commerce',
+        description: 'A complete shopping experience with product listings, cart flows and protected user accounts.',
+        stack: 'React, Redux, Node.js, Express, MongoDB, JWT',
+        shape: 'bag',
+        background: '#FFF0E0',
+    },
+    {
+        title: 'Cross-Platform Mobile App',
+        description: 'A connected mobile app with real-time data, push notifications and deep linking.',
+        stack: 'React Native, Expo, Firebase, Firestore',
+        shape: 'bell',
+        background: '#E4F7FA',
+    },
+    {
+        title: 'Portfolio & Blog Platform',
+        description: 'A content platform that mixes server-side and static rendering for speed and SEO.',
+        stack: 'Next.js, TypeScript, Tailwind CSS, Vercel',
+        shape: 'book',
+        background: '#F5ECFF',
+    },
 ];
 
 export const path = [

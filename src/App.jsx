@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { MotionConfig } from 'motion/react';
 import DotCanvas from './Component/Dots/DotCanvas';
 import Section from './Component/Dots/Section';
+import WhatsAppForm from './Component/Dots/WhatsAppForm';
 import { headlineSkills, path, profile, work } from './data/profile';
 
 const slug = (title) => title.toLowerCase().replace(/\W+/g, '-');
@@ -94,7 +95,7 @@ function App() {
             <h2>{title}</h2>
             <p>{description}</p>
             <p className="stack">{stack}</p>
-            <a className="text-link" href={url} {...external}>{linkLabel}</a>
+            {url && <a className="text-link" href={url} {...external}>{linkLabel}</a>}
             {image && (
               <a className="shot" href={url} {...external} tabIndex={-1} aria-hidden="true">
                 <img src={image} alt="" width="1000" height="625" loading="lazy" />
@@ -110,11 +111,12 @@ function App() {
           </ol>
         </Section>
 
-        <Section id="contact">
+        <Section id="contact" className="panel-contact">
           <h2>Say hello</h2>
           <p>I’m looking for frontend and React Native roles.</p>
-          <a className="btn" href={`mailto:${profile.email}`}>{profile.email}</a>
+          <WhatsAppForm />
           <div className="contact-links">
+            <a className="text-link" href={`mailto:${profile.email}`}>{profile.email}</a>
             <a className="text-link" href={`https://wa.me/${profile.whatsapp}`} {...external}>WhatsApp</a>
             <a className="text-link" href={`tel:${profile.phone.replace(/\s/g, '')}`}>{profile.phone}</a>
             <a className="text-link" href={profile.github} {...external}>GitHub</a>

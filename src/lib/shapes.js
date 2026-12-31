@@ -122,6 +122,53 @@ const drawings = {
             box(ctx, YELLOW, 110, 192 + i * 24, 28, 14, 7);
         });
     }],
+    bag: [260, 300, (ctx) => {
+        ctx.strokeStyle = NAVY;
+        ctx.lineWidth = 14;
+        ctx.beginPath();
+        ctx.arc(130, 90, 52, Math.PI, 0);
+        ctx.stroke();
+        ctx.fillStyle = CORAL;
+        ctx.beginPath();
+        [[28, 88], [232, 88], [250, 290], [10, 290]].forEach(([x, y]) => ctx.lineTo(x, y));
+        ctx.fill();
+        box(ctx, NAVY, 71, 84, 14, 40, 7);
+        box(ctx, NAVY, 175, 84, 14, 40, 7);
+        ctx.strokeStyle = YELLOW;
+        ctx.lineWidth = 16;
+        ctx.lineCap = 'round';
+        ctx.beginPath();
+        ctx.arc(130, 178, 46, 0.15 * Math.PI, 0.85 * Math.PI);
+        ctx.stroke();
+    }],
+    bell: [300, 300, (ctx) => {
+        disc(ctx, NAVY, 150, 30, 18);
+        ctx.fillStyle = VIOLET;
+        ctx.beginPath();
+        ctx.moveTo(40, 226);
+        ctx.bezierCurveTo(84, 186, 56, 44, 150, 44);
+        ctx.bezierCurveTo(244, 44, 216, 186, 260, 226);
+        ctx.fill();
+        box(ctx, NAVY, 28, 232, 244, 18, 9);
+        disc(ctx, YELLOW, 150, 272, 20);
+        erase(ctx, () => disc(ctx, '#000', 228, 76, 44));
+        disc(ctx, CORAL, 228, 76, 34);
+    }],
+    book: [340, 250, (ctx) => {
+        [[1, TEAL], [-1, VIOLET]].forEach(([side, color]) => {
+            const x = (offset) => 170 + side * offset;
+            ctx.fillStyle = color;
+            ctx.beginPath();
+            ctx.moveTo(x(6), 44);
+            ctx.quadraticCurveTo(x(80), 2, x(160), 30);
+            ctx.lineTo(x(160), 210);
+            ctx.quadraticCurveTo(x(80), 182, x(6), 226);
+            ctx.fill();
+            erase(ctx, () => [0, 1, 2].forEach((i) => box(ctx, '#000', Math.min(x(34), x(136)), 66 + i * 36, 102, 14, 7)));
+        });
+        box(ctx, NAVY, 164, 40, 12, 196, 6);
+        box(ctx, CORAL, 268, 14, 20, 62, 3);
+    }],
     climb: [300, 300, (ctx) => {
         box(ctx, NAVY, 16, 14, 9, 272);
         box(ctx, NAVY, 16, 277, 272, 9);

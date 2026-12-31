@@ -15,6 +15,9 @@ const MOTION = {
     diya: (t) => ({ dy: Math.sin(t * 1.4) * 6 }),
     truck: (t, width) => ({ dx: Math.sin(t * 1.1) * width * 0.035, dy: -Math.abs(Math.sin(t * 9)) * 4 }),
     phone: (t) => ({ dy: Math.sin(t * 1.4) * 8 }),
+    bag: (t) => ({ angle: Math.sin(t * 1.5) * 0.06 }),
+    bell: (t) => ({ angle: Math.sin(t * 2.4) * 0.14 }),
+    book: (t) => ({ dy: Math.sin(t * 1.4) * 8 }),
     envelope: (t) => ({ dy: Math.sin(t * 1.8) * 12 }),
 };
 const STILL = () => ({});
@@ -134,7 +137,7 @@ export const createDotField = ({ canvas, shapes, reduced }) => {
     };
 
     const burst = (event) => {
-        if (event.target.closest('a, button')) return;
+        if (event.target.closest('a, button, form')) return;
         dots.forEach((dot) => {
             const dx = dot.x - event.clientX;
             const dy = dot.y - event.clientY;
